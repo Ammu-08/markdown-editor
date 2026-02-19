@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <h1>📝 Markdown Studio</h1>
+            <div class="stats">
+                <span id="wordCount">0 words</span>
+                <span id="charCount">0 characters</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <button id="viewToggle" class="btn-icon" title="Toggle View">⚡</button>
+            <button id="themeToggle" class="btn-icon" title="Toggle Theme">🌙</button>
+            <button id="clearBtn" class="btn-icon" title="Clear">🗑️</button>
+            <button id="downloadBtn" class="btn" title="Download HTML">Download</button>
+        </div>
+    </header>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+        <button class="tool-btn" data-action="bold" title="Bold (Ctrl+B)"><strong>B</strong></button>
+        <button class="tool-btn" data-action="italic" title="Italic (Ctrl+I)"><em>I</em></button>
+        <button class="tool-btn" data-action="heading" title="Heading">H1</button>
+        <button class="tool-btn" data-action="code" title="Code">&lt;/&gt;</button>
+        <button class="tool-btn" data-action="link" title="Link">🔗</button>
+        <button class="tool-btn" data-action="image" title="Image">🖼️</button>
+        <button class="tool-btn" data-action="list" title="List">📋</button>
+        <button class="tool-btn" data-action="quote" title="Quote">💬</button>
+        <button class="tool-btn" data-action="table" title="Table">📊</button>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container" id="mainContainer">
+        <!-- Editor Panel -->
+        <div class="editor-panel" id="editorPanel">
+            <textarea id="editor" placeholder="Start typing your markdown here...
+
+# Welcome to Markdown Studio
+
+Try these features:
+- **Bold** and *italic* text
+- [Links](https://example.com)
+- `Code` and code blocks
+- > Blockquotes
+- Lists and tables
+
+Happy writing! ✨"></textarea>
+        </div>
+
+        <!-- Preview Panel -->
+        <div class="preview-panel" id="previewPanel">
+            <div id="preview" class="preview-content"></div>
+        </div>
+    </div>
+
+    <!-- Auto-save Indicator -->
+    <div class="save-indicator" id="saveIndicator">
+        <span>✓ Saved</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
